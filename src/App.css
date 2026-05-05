@@ -1,0 +1,29 @@
+input {
+  background-color: white;
+  margin: 10px  4px;
+  padding: 8px;
+  outline: none;
+  border-radius: 5px;
+
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;  
+}
+
+textarea {
+  background-color: white;
+  margin: 0px 4px;
+  padding: 8px;
+  outline: none;
+  border-radius: 5px;
+}
+
+.kk {
+  background: linear-gradient(to right, rgb(16, 140, 198) 40%, rgba(29, 151, 125, 0.416) , rgba(29, 151, 125, 0.068) );
+}
