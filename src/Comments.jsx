@@ -19,7 +19,7 @@ const Comments = () => {
       <div className="flex gap-4 flex-wrap justify-center">
         {comments.map((comment, index) => (
           <div
-            className="w-[200px] bg-gray-200 p-4 rounded-lg mb-4 flex flex-col items-start gap-2"
+            className="w-50 bg-gray-200 p-4 rounded-lg mb-4 flex flex-col items-start gap-2"
             key={index}>
             <h2 className=" text-lg font-bold text-center">
               @{comment.username}
